@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Saturday Globe — 28 November 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; overflow:hidden; background:#fff; color:#111;
+    font-family:"DejaVu Sans",Arial,sans-serif; }
+  .page { width:1024px; height:1024px; padding:0 14px; }
+  .red { color:#9b1b1b; }
+  /* masthead */
+  .mast { display:flex; justify-content:space-between; align-items:flex-start; padding-top:8px; }
+  .name { font-family:"DejaVu Serif",Georgia,serif; font-weight:700; font-size:41px; letter-spacing:1px; line-height:1; }
+  .tag { font-size:10px; letter-spacing:2px; margin-top:4px; color:#333; }
+  .datecheck { border:2.5px solid #9b1b1b; color:#9b1b1b; text-align:center; padding:5px 10px; font-weight:700; }
+  .datecheck .big { font-size:15px; }
+  .datecheck .small { font-size:9px; letter-spacing:1px; }
+  .rule { border-top:3px solid #111; border-bottom:1px solid #111; height:4px; margin:6px 0 4px; }
+  .dateline { font-size:33px; font-weight:700; letter-spacing:0.5px; line-height:1.05; }
+  .subhead { font-size:13.5px; font-style:italic; color:#9b1b1b; font-weight:700; margin-top:3px; }
+  /* KPI strip */
+  .kpi { display:flex; border-top:2px solid #111; border-bottom:2px solid #111; margin-top:7px; }
+  .kpi div { flex:1; text-align:center; padding:5px 2px 4px; border-left:1px solid #999; }
+  .kpi div:first-child { border-left:none; }
+  .kpi b { font-size:25px; display:block; line-height:1; }
+  .kpi span { font-size:8.5px; line-height:1.15; display:block; margin-top:2px; color:#222; }
+  .regions { font-size:11px; font-weight:700; padding:4px 0 3px; letter-spacing:0.3px; }
+  .regions .r { color:#9b1b1b; }
+  /* scenes grid */
+  .scenes { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin-top:2px; }
+  .card { border:1.5px solid #111; padding:4px 5px 3px; height:96px; position:relative; background:#fff; }
+  .card .top { display:flex; align-items:center; gap:4px; }
+  .num { background:#9b1b1b; color:#fff; font-weight:700; font-size:11px; width:17px; height:17px;
+    line-height:17px; text-align:center; border-radius:50%; flex:none; }
+  .region { font-size:8.5px; font-weight:700; letter-spacing:0.5px; }
+  .badge { margin-left:auto; font-size:7.5px; font-weight:700; padding:1px 3px; letter-spacing:0.4px; }
+  .badge.off { background:#111; color:#fff; }
+  .badge.con { border:1.2px solid #111; }
+  .badge.rep { border:1.2px solid #9b1b1b; color:#9b1b1b; }
+  .card .body { display:flex; gap:5px; margin-top:3px; }
+  .icon { width:40px; height:40px; flex:none; border:1px solid #999; }
+  .card h3 { font-size:11.5px; line-height:1.15; font-weight:700; }
+  .why { font-size:9px; line-height:1.25; color:#222; margin-top:2px; }
+  .why b { color:#9b1b1b; }
+  .src { font-size:8px; color:#555; margin-top:2px; }
+  .summary { border:1.5px solid #9b1b1b; background:#fdf3f3; text-align:center; padding:8px 4px; height:96px; }
+  .summary b { font-size:30px; color:#9b1b1b; display:block; line-height:1; }
+  .summary span { font-size:9px; font-weight:700; line-height:1.3; display:block; margin-top:3px; }
+  /* map row */
+  .maprow { display:flex; gap:8px; margin-top:7px; }
+  .mapbox { flex:none; width:636px; border:1.5px solid #111; }
+  .mapbox h4, .sidebox h4 { font-size:11px; letter-spacing:1px; background:#111; color:#fff; padding:3px 6px; }
+  .side { flex:1; display:flex; flex-direction:column; gap:7px; }
+  .sidebox { border:1.5px solid #111; flex:1; }
+  .sidebox .in { padding:5px 7px; font-size:9.5px; line-height:1.45; }
+  .sidebox .in b { font-size:9.5px; }
+  .tl b { color:#9b1b1b; }
+  /* list */
+  .listhead { font-size:12px; font-weight:700; letter-spacing:0.5px; margin-top:7px;
+    border-bottom:2px solid #111; padding-bottom:2px; }
+  .list { font-size:9.5px; line-height:9.5px; margin-top:2px; }
+  .list div { white-space:nowrap; overflow:hidden; }
+  .list b { color:#9b1b1b; }
+  .list .reg { font-weight:700; }
+  /* footer */
+  .foot { margin-top:5px; background:#9b1b1b; color:#fff; font-size:9px; font-weight:700;
+    padding:4px 8px; line-height:1.3; white-space:nowrap; }
+  .credit { font-size:8.5px; color:#555; text-align:center; margin-top:3px; }
+</style></head>
+<body><div class="page">
+
+  <div class="mast">
+    <div>
+      <div class="name">THE SATURDAY GLOBE</div>
+      <div class="tag">THE WORLD IN ONE DAY &nbsp;·&nbsp; v7 SATURDAY BROADSHEET &nbsp;·&nbsp; 35 STORIES</div>
+    </div>
+    <div class="datecheck"><div class="big">&#10003; DATE CHECK</div><div class="small">SAT 28 NOV 2026 &middot; VERIFIED</div></div>
+  </div>
+  <div class="rule"></div>
+  <div class="dateline">SATURDAY 28 NOVEMBER 2026</div>
+  <div class="subhead">School blast kills 10 in Kunar &nbsp;&middot;&nbsp; Wedding hit in Myanmar &nbsp;&middot;&nbsp; Russia claims 1,246 drones downed</div>
+
+  <div class="kpi">
+    <div><b>1,246</b><span>drones Russia claims<br>downed overnight</span></div>
+    <div><b>10</b><span>students killed in<br>Kunar blast; 110 hurt</span></div>
+    <div><b>123</b><span>deaths in Mackenzie<br>manslaughter verdict</span></div>
+    <div><b>&euro;556bn</b><span>Germany&rsquo;s record<br>2027 budget</span></div>
+    <div><b>14</b><span>dead on migrant boat<br>off Canary Islands</span></div>
+    <div><b>33</b><span>Chinese warplanes<br>around Taiwan</span></div>
+  </div>
+  <div class="regions">35 STORIES &mdash; <span class="r">EUROPE 11 &middot; ASIA 6 &middot; AMERICAS 6 &middot; MIDDLE EAST 5 &middot; GLOBAL 4 &middot; AFRICA 2 &middot; OCEANIA 1</span></div>
+
+  <div class="scenes">
+    <div class="card"><div class="top"><span class="num">1</span><span class="region">AFGHANISTAN</span><span class="badge con">CONFIRMED</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><polygon points="20,3 24,13 34,10 28,19 38,23 28,26 31,36 21,29 15,38 14,27 4,26 12,19 6,11 16,13" fill="#9b1b1b"/><circle cx="20" cy="21" r="4" fill="#fff"/></svg>
+      <div><h3>Blast beside school in Kunar kills 10 students</h3><div class="why"><b>WHY IT MATTERS:</b> Deadliest school-area blast in years; mining explosives stored by classrooms.</div><div class="src">BBC &middot; Al Jazeera &middot; Guardian</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">2</span><span class="region">MYANMAR</span><span class="badge rep">REPORTED</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><path d="M4,22 L30,10 L34,14 L14,26 L10,34 L8,26 Z" fill="#111"/><path d="M14,26 L26,30 L12,32 Z" fill="#9b1b1b"/></svg>
+      <div><h3>Airstrikes kill dozens; ~20 dead at a wedding</h3><div class="why"><b>WHY IT MATTERS:</b> Civilian sites hit again in a war that has displaced millions.</div><div class="src">Guardian &middot; BBC &middot; The Hindu</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">3</span><span class="region">UKRAINE</span><span class="badge rep">REPORTED</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><circle cx="9" cy="9" r="4" fill="none" stroke="#111" stroke-width="2"/><circle cx="31" cy="9" r="4" fill="none" stroke="#111" stroke-width="2"/><circle cx="9" cy="31" r="4" fill="none" stroke="#111" stroke-width="2"/><circle cx="31" cy="31" r="4" fill="none" stroke="#111" stroke-width="2"/><rect x="15" y="15" width="10" height="10" fill="#9b1b1b"/><path d="M12,12 L18,18 M28,12 L22,18 M12,28 L18,22 M28,28 L22,22" stroke="#111" stroke-width="1.5"/></svg>
+      <div><h3>Russia claims 1,246 drones downed overnight</h3><div class="why"><b>WHY IT MATTERS:</b> Drone war scales up as winter nears; Kyiv offers a Black Sea ceasefire.</div><div class="src">CBS &middot; SCMP &middot; The Hindu</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">4</span><span class="region">TAIWAN</span><span class="badge con">CONFIRMED</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><path d="M10,36 L10,6" stroke="#111" stroke-width="2.5"/><path d="M10,6 L34,11 L10,17 Z" fill="#9b1b1b"/></svg>
+      <div><h3>KMT holds Taipei; China sends 33 warplanes</h3><div class="why"><b>WHY IT MATTERS:</b> Result shapes the 2028 presidential race; Beijing is watching.</div><div class="src">Japan Times &middot; France 24</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">5</span><span class="region">AUSTRALIA</span><span class="badge off">OFFICIAL</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><polygon points="20,6 36,16 4,16" fill="#111"/><rect x="7" y="18" width="4" height="12" fill="#111"/><rect x="18" y="18" width="4" height="12" fill="#111"/><rect x="29" y="18" width="4" height="12" fill="#111"/><rect x="4" y="31" width="32" height="3" fill="#9b1b1b"/></svg>
+      <div><h3>Labor loses Victoria after 12 years</h3><div class="why"><b>WHY IT MATTERS:</b> Ends 12 years of Labor rule in Australia&rsquo;s second-largest state.</div><div class="src">Guardian &middot; ABC News Australia</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">6</span><span class="region">SPAIN</span><span class="badge con">CONFIRMED</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><rect x="7" y="14" width="26" height="18" fill="none" stroke="#111" stroke-width="2"/><rect x="15" y="8" width="10" height="7" fill="#111"/><path d="M13,25 L18,30 L28,18" fill="none" stroke="#9b1b1b" stroke-width="3"/></svg>
+      <div><h3>Spain votes Sunday; right leads the polls</h3><div class="why"><b>WHY IT MATTERS:</b> PP + Vox could govern; Vox&rsquo;s first national role since Franco.</div><div class="src">NPR &middot; UPI &middot; Guardian</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">7</span><span class="region">GULF</span><span class="badge con">CONFIRMED</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><path d="M20,3 L26,14 L26,26 L14,26 L14,14 Z" fill="#111"/><path d="M14,26 L20,36 L26,26" fill="#9b1b1b"/><path d="M14,14 L8,20 M26,14 L32,20" stroke="#111" stroke-width="2"/></svg>
+      <div><h3>Riyadh missile intercepted; US disables ship</h3><div class="why"><b>WHY IT MATTERS:</b> Gulf energy sites under fire; the Iran oil blockade bites.</div><div class="src">Straits Times &middot; CBS &middot; PBS</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">8</span><span class="region">GAZA</span><span class="badge con">CONFIRMED</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="#111" stroke-width="2"/><rect x="17" y="9" width="6" height="22" fill="#9b1b1b"/><rect x="9" y="17" width="22" height="6" fill="#9b1b1b"/></svg>
+      <div><h3>Strike kills two MSF guards in Gaza City</h3><div class="why"><b>WHY IT MATTERS:</b> Aid work grows harder; MSF staff killed in Gaza now 17.</div><div class="src">BBC &middot; CBS &middot; France 24</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">9</span><span class="region">KENYA</span><span class="badge off">OFFICIAL</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><rect x="6" y="8" width="18" height="8" fill="#111" transform="rotate(-30 15 12)"/><rect x="20" y="18" width="4" height="16" fill="#111" transform="rotate(-30 22 26)"/><rect x="5" y="33" width="30" height="3" fill="#9b1b1b"/></svg>
+      <div><h3>Cult leader guilty over 123 more deaths</h3><div class="why"><b>WHY IT MATTERS:</b> Accountability at last for the Shakahola starvation deaths.</div><div class="src">BBC &middot; RFI</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">10</span><span class="region">PERU</span><span class="badge con">CONFIRMED</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><ellipse cx="18" cy="22" rx="12" ry="7" fill="#111"/><path d="M4,12 L36,12" stroke="#111" stroke-width="2.5"/><path d="M28,20 L37,16" stroke="#111" stroke-width="2"/><path d="M14,29 L12,35 M22,29 L24,35" stroke="#111" stroke-width="2"/></svg>
+      <div><h3>Army helicopter crash kills 8 in Peru</h3><div class="why"><b>WHY IT MATTERS:</b> Crash on a rescue mission in the coca-growing VRAEM valley.</div><div class="src">BBC &middot; La Naci&oacute;n &middot; Guardian</div></div></div></div>
+    <div class="card"><div class="top"><span class="num">11</span><span class="region">ISRAEL</span><span class="badge con">CONFIRMED</span></div>
+      <div class="body"><svg class="icon" viewBox="0 0 40 40"><circle cx="15" cy="20" r="10" fill="none" stroke="#111" stroke-width="2.5"/><circle cx="25" cy="20" r="10" fill="none" stroke="#9b1b1b" stroke-width="2.5"/></svg>
+      <div><h3>Netanyahu offers rotating premiership</h3><div class="why"><b>WHY IT MATTERS:</b> The talks decide who leads Israel&rsquo;s next government.</div><div class="src">CBC &middot; Guardian &middot; Al Jazeera</div></div></div></div>
+    <div class="summary"><b>35</b><span>STORIES<br>11 SCENES<br>7 REGIONS<br>1 DAY</span></div>
+  </div>
+
+  <div class="maprow">
+    <div class="mapbox"><h4>WHERE IT HAPPENED &mdash; THE 11 SCENES, PINNED</h4>
+      <svg width="632" height="152" viewBox="0 0 620 158">
+        <g fill="#e8e8e8" stroke="#888" stroke-width="1">
+          <path d="M70,22 L140,8 L196,14 L212,32 L194,50 L156,62 L110,64 L80,48 L64,30 Z"/>
+          <path d="M214,6 L238,4 L243,16 L220,20 Z"/>
+          <path d="M164,84 L196,80 L216,96 L208,130 L190,152 L170,126 L158,100 Z"/>
+          <path d="M300,18 L340,10 L372,16 L380,30 L362,44 L330,46 L306,36 Z"/>
+          <path d="M298,26 L306,22 L310,32 L302,36 Z"/>
+          <path d="M308,58 L352,52 L386,60 L396,86 L380,120 L352,138 L326,116 L308,84 Z"/>
+          <path d="M386,12 L560,6 L604,18 L596,44 L560,58 L510,66 L460,60 L410,52 L388,34 Z"/>
+          <path d="M500,74 L530,72 L540,84 L512,88 Z"/>
+          <path d="M556,40 L566,34 L572,46 L562,52 Z"/>
+          <path d="M504,118 L566,112 L588,128 L562,148 L516,144 Z"/>
+        </g>
+        <g font-size="8" fill="#999" font-family="DejaVu Sans,Arial,sans-serif">
+          <text x="52" y="104">PACIFIC</text><text x="238" y="82">ATLANTIC</text><text x="452" y="106">INDIAN OCEAN</text>
+        </g>
+        <g font-size="9" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif">
+          <circle cx="415" cy="50" r="9" fill="#9b1b1b"/><text x="415" y="53" fill="#fff">1</text>
+          <circle cx="458" cy="69" r="9" fill="#9b1b1b"/><text x="458" y="72" fill="#fff">2</text>
+          <circle cx="347" cy="29" r="9" fill="#9b1b1b"/><text x="347" y="32" fill="#fff">3</text>
+          <circle cx="501" cy="65" r="9" fill="#9b1b1b"/><text x="501" y="68" fill="#fff">4</text>
+          <circle cx="542" cy="140" r="9" fill="#9b1b1b"/><text x="542" y="143" fill="#fff">5</text>
+          <circle cx="286" cy="43" r="9" fill="#9b1b1b"/><text x="286" y="46" fill="#fff">6</text>
+          <circle cx="373" cy="63" r="9" fill="#9b1b1b"/><text x="373" y="66" fill="#fff">7</text>
+          <circle cx="350" cy="58" r="9" fill="#9b1b1b"/><text x="350" y="61" fill="#fff">8</text>
+          <circle cx="361" cy="100" r="9" fill="#9b1b1b"/><text x="361" y="103" fill="#fff">9</text>
+          <circle cx="165" cy="110" r="9" fill="#9b1b1b"/><text x="165" y="113" fill="#fff">10</text>
+          <circle cx="368" cy="44" r="9" fill="#9b1b1b"/><text x="368" y="47" fill="#fff">11</text>
+        </g>
+      </svg>
+    </div>
+    <div class="side">
+      <div class="sidebox"><h4>HOW SURE</h4><div class="in">
+        <b>OFFICIAL</b> &mdash; authority record: court, result, ministry<br>
+        <b>CONFIRMED</b> &mdash; reported by 2+ major wires / outlets<br>
+        <b>REPORTED</b> &mdash; single source, or a claim not yet verified
+      </div></div>
+      <div class="sidebox"><h4>THE DAY IN ORDER</h4><div class="in tl">
+        <b>OVERNIGHT</b> &mdash; Russia says 1,246 drones downed<br>
+        <b>MORNING</b> &mdash; Blast beside Kunar school<br>
+        <b>MIDDAY</b> &mdash; Taiwan counts its local votes<br>
+        <b>AFTERNOON</b> &mdash; Victoria called for the Coalition<br>
+        <b>EVENING</b> &mdash; France marches; Spain&rsquo;s campaigns close
+      </div></div>
+    </div>
+  </div>
+
+  <div class="listhead">ALSO ON SATURDAY 28 NOVEMBER &mdash; 24 MORE DATED STORIES</div>
+  <div class="list">
+    <div><b>12</b> &nbsp;<span class="reg">FALKLANDS</span> &mdash; Tribunal rejects Argentina bid to halt oil drilling, 18&ndash;3 &middot; BBC</div>
+    <div><b>13</b> &nbsp;<span class="reg">GERMANY</span> &mdash; Bundestag passes record &euro;556bn budget for 2027, 317&ndash;260 &middot; Reuters</div>
+    <div><b>14</b> &nbsp;<span class="reg">FRANCE</span> &mdash; 44,500 march nationwide; 7 police hurt in Biarritz &middot; Reuters</div>
+    <div><b>15</b> &nbsp;<span class="reg">CANARY IS.</span> &mdash; 14 found dead on migrant boat off Spain &middot; Reuters</div>
+    <div><b>16</b> &nbsp;<span class="reg">UGANDA</span> &mdash; Africa&rsquo;s first mRNA Ebola vaccine trial begins &middot; Africanews</div>
+    <div><b>17</b> &nbsp;<span class="reg">GLOBAL</span> &mdash; UN: hunger to deepen in 16 countries in six months &middot; CBC</div>
+    <div><b>18</b> &nbsp;<span class="reg">UK</span> &mdash; Energy bills to rise 26% in January &middot; Al Jazeera</div>
+    <div><b>19</b> &nbsp;<span class="reg">NORWAY</span> &mdash; Norse Atlantic files for bankruptcy as fuel costs soar &middot; CNBC</div>
+    <div><b>20</b> &nbsp;<span class="reg">MARKETS</span> &mdash; S&amp;P 500 +1.6% in Black Friday trade; Shanghai +3.7% &middot; UPI</div>
+    <div><b>21</b> &nbsp;<span class="reg">OIL</span> &mdash; Brent near $91 as Houthi attacks tighten supply &middot; CNBC</div>
+    <div><b>22</b> &nbsp;<span class="reg">KUWAIT</span> &mdash; Italy says Iranian-made drone killed two Italians; UN chief condemns &middot; Al Jazeera</div>
+    <div><b>23</b> &nbsp;<span class="reg">PALESTINE</span> &mdash; Eight nations urge Palestinian Authority vote by early 2027 &middot; Reuters</div>
+    <div><b>24</b> &nbsp;<span class="reg">EU</span> &mdash; Leaders fail to agree 2028&ndash;2034 budget; Ukraine loan in limbo &middot; PBS</div>
+    <div><b>25</b> &nbsp;<span class="reg">EU</span> &mdash; Plug-in hybrid emissions rating update delayed to 2030 &middot; Reuters</div>
+    <div><b>26</b> &nbsp;<span class="reg">UK</span> &mdash; Net migration falls to 77,000, lowest in about 30 years &middot; Le Figaro</div>
+    <div><b>27</b> &nbsp;<span class="reg">N. KOREA</span> &mdash; Hackers launder $6.3bn crypto haul, US says &middot; Japan Times</div>
+    <div><b>28</b> &nbsp;<span class="reg">CYBER</span> &mdash; UK pensions dept confirms attack; USAF cloud reportedly hacked &middot; Guardian</div>
+    <div><b>29</b> &nbsp;<span class="reg">TECH</span> &mdash; OpenAI countersues Apple over trade secrets &middot; BBC</div>
+    <div><b>30</b> &nbsp;<span class="reg">CHINA</span> &mdash; Denisovan remains + unknown archaic lineage found in southern China &middot; Phys.org</div>
+    <div><b>31</b> &nbsp;<span class="reg">SPACE</span> &mdash; Event Horizon Telescope images black hole jet in detail &middot; Phys.org</div>
+    <div><b>32</b> &nbsp;<span class="reg">SPACE</span> &mdash; NASA Escapade probes photograph Earth en route to Mars &middot; La Naci&oacute;n</div>
+    <div><b>33</b> &nbsp;<span class="reg">USA</span> &mdash; Macy&rsquo;s parade held two days late, first time ever off-day &middot; Euronews</div>
+    <div><b>34</b> &nbsp;<span class="reg">BRAZIL</span> &mdash; Palmeiras win 4th Copa Libertadores, 1&ndash;0 vs Estudiantes &middot; FIFA</div>
+    <div><b>35</b> &nbsp;<span class="reg">JAPAN</span> &mdash; Malinin sets short-program world record 114.81 at NHK Trophy &middot; Japan Times</div>
+  </div>
+
+  <div class="foot">DATE CHECK &#10003; &mdash; 28 Nov 2026 was a Saturday. Every story happened or was first reported that day.</div>
+  <div class="credit">THE SATURDAY GLOBE &middot; v7 Saturday Broadsheet &middot; Built by my AI agent on make.fun &middot; Sources as named on each story</div>
+
+</div>
+<script>window.__shotReady = true;</script>
+</body></html>
